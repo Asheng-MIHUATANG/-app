@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的项目 · CMF Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./workflow.css">
+<link rel="stylesheet" href="./studio-ui.css">
+<script defer src="./projects.js"></script>
+</head>
+<body class="project-page">
+<header class="project-header">
+  <a class="project-brand" href="./home.html">
+    <svg class="brand-svg" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+      <rect x="2.5" y="2.5" width="23" height="23" rx="6" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M8.5 19.5L13.5 14.5H20" stroke="#F97316" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="8.5" cy="19.5" r="2.2" fill="#F97316"/>
+      <rect x="13.5" y="7.5" width="7" height="3.2" rx="1" fill="currentColor" opacity="0.9"/>
+    </svg>
+    <span>CMF Studio</span>
+    <span class="project-ver">PRO 3.0</span>
+  </a>
+  <div class="project-header-actions">
+    <button type="button" class="work-secondary project-theme-btn" id="proj-theme-toggle" title="切换深色 / 浅色外观">切换主题</button>
+    <a class="work-secondary" href="./home.html">返回首页</a>
+  </div>
+</header>
+<main class="project-container">
+  <div class="project-heading">
+    <div>
+      <h1>我的项目</h1>
+      <p>从产品渲染图制作 CMF 工艺标注与规格书，项目自动保存在当前浏览器本地。</p>
+    </div>
+    <div class="project-toolbar">
+      <input type="search" id="project-search" class="project-search" placeholder="搜索项目名称…" aria-label="搜索项目名称">
+      <a class="work-primary" id="new-project" href="./?doc=new">新建项目</a>
+    </div>
+  </div>
+  <p id="project-status" role="status">正在读取项目…</p>
+  <div id="project-list" class="project-list"></div>
+</main>
+<script>
+  (function () {
+    const root = document.documentElement;
+    root.setAttribute('data-theme', localStorage.getItem('cmf-studio-theme') || 'dark');
+    document.getElementById('proj-theme-toggle')?.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('cmf-studio-theme', next);
+    });
+  })();
+</script>
+</body>
+</html>

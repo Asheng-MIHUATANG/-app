@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMF Studio — 工业设计 CMF 专业标注工作台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./home.css" />
+</head>
+<body class="cmf-home">
+  <!-- Precision Swiss Topbar -->
+  <header class="home-nav">
+    <div class="home-nav-inner">
+      <a class="home-brand" href="./home.html" aria-label="CMF Studio 首页">
+        <span class="home-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="2.5" y="2.5" width="23" height="23" rx="6" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M8.5 19.5L13.5 14.5H20" stroke="#F97316" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="8.5" cy="19.5" r="2.2" fill="#F97316"/>
+            <rect x="13.5" y="7.5" width="7" height="3.2" rx="1" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </span>
+        <span class="home-brand-title">CMF Studio</span>
+        <span class="home-brand-ver">PRO 3.0</span>
+      </a>
+
+      <nav class="home-nav-links" aria-label="主导航">
+        <a href="#features">核心能力</a>
+        <a href="#workflow">工作流</a>
+        <a href="./projects.html">项目库</a>
+      </nav>
+
+      <div class="home-nav-actions">
+        <button type="button" class="home-icon-btn" id="home-theme-toggle" title="切换深色 / 浅色外观" aria-label="切换深色 / 浅色外观">
+          <svg class="ico-sun" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="10" cy="10" r="3.5"/>
+            <path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4"/>
+          </svg>
+          <svg class="ico-moon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16.5 11.8A6.8 6.8 0 0 1 8.2 3.5a6.8 6.8 0 1 0 8.3 8.3Z"/>
+          </svg>
+        </button>
+        <a class="home-btn home-btn-ghost" href="./projects.html">我的项目</a>
+        <a class="home-btn home-btn-primary" href="./index.html?new=1">
+          <span>进入工作台</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 8h9M8.5 3.5 13 8l-4.5 4.5"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <!-- Asymmetric Swiss Hero + Interactive Drone CMF Stage -->
+    <section class="hero-section">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="hero-dot"></span>
+          <span>INDUSTRIAL DESIGN · CMF SPECIFICATION SUITE</span>
+        </div>
+        <h1 class="hero-title">
+          把工业设计 CMF 标注，<br />做成<span class="hero-accent">展板级</span>交付标准
+        </h1>
+        <p class="hero-desc">
+          专为工业设计师打造的在线 CMF 标注工作台。支持锚点自动吸色并匹配潘通 C 色号、AI 文本批量建框、红点级极简细线预设，以及可编辑 PPTX / PDF / PNG 一键导出。
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="home-btn home-btn-primary home-btn-lg" href="./index.html?new=1">
+            <span>立即开始标注</span>
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3.5 8h9M8.5 3.5 13 8l-4.5 4.5"/>
+            </svg>
+          </a>
+          <a class="home-btn home-btn-outline home-btn-lg" href="./projects.html">打开项目库</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-val">150+</span>
+            <span class="metric-lbl">潘通 Solid Coated (C) 色库</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">ΔE &lt; 2.0</span>
+            <span class="metric-lbl">CIELAB 像素级自动吸色</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">PPTX · PDF</span>
+            <span class="metric-lbl">多画板矢量规格书导出</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Live CMF Showcase Stage (Official DJI Inspire 3) -->
+      <div class="hero-stage-wrap">
+        <div class="stage-chrome">
+          <div class="stage-chrome-left">
+            <span class="stage-tag">SPEC · DJI INSPIRE 3</span>
+            <span class="stage-meta">FULL-FRAME 8K CINEMA DRONE · 4 CALLOUTS</span>
+          </div>
+          <div class="stage-chrome-right">
+            <span class="stage-hint">点击或悬停热点查看实机 CMF 规格</span>
+          </div>
+        </div>
+
+        <div class="stage-viewport" id="hero-stage">
+          <span class="tick tl" aria-hidden="true"></span>
+          <span class="tick tr" aria-hidden="true"></span>
+          <span class="tick bl" aria-hidden="true"></span>
+          <span class="tick br" aria-hidden="true"></span>
+
+          <img class="stage-img" src="./hero-drone.jpg" alt="大疆 DJI Inspire 3 电影级航拍无人机官方实拍与 CMF 标注示例" />
+
+          <!-- Precision Hairline Elbow Leader Overlay (exact 900x519 coordinate space) -->
+          <svg class="stage-overlay" viewBox="0 0 900 519" preserveAspectRatio="none" aria-hidden="true">
+            <g class="callout-line is-active" data-spot="0">
+              <polyline points="432,169 350,86 190,86" />
+            </g>
+            <g class="callout-line" data-spot="1">
+              <polyline points="567,228 655,112 735,112" />
+            </g>
+            <g class="callout-line" data-spot="2">
+              <polyline points="342,340 260,425 190,425" />
+            </g>
+            <g class="callout-line" data-spot="3">
+              <polyline points="671,278 730,395 760,395" />
+            </g>
+          </svg>
+
+          <!-- 01 Fuselage Top Shell -->
+          <button type="button" class="hotspot is-active" data-spot="0" style="left:48.0%;top:32.5%;" aria-label="01 流线型机身顶壳">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-core"></span>
+          </button>
+          <button type="button" class="stage-label is-active" data-spot="0" style="left:3.5%;top:11.5%;">
+            <span class="sl-id">01</span>
+            <span class="sl-body">
+              <strong>流线型机身顶壳</strong>
+              <small>镁铝合金 · 细喷砂钛银灰</small>
+            </span>
+          </button>
+
+          <!-- 02 3K Carbon Boom Arm -->
+          <button type="button" class="hotspot" data-spot="1" style="left:63.0%;top:44.0%;" aria-label="02 3K 碳纤维变形机臂">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-core"></span>
+          </button>
+          <button type="button" class="stage-label" data-spot="1" style="right:3.5%;top:16.5%;">
+            <span class="sl-id">02</span>
+            <span class="sl-body">
+              <strong>3K 碳纤维机臂</strong>
+              <small>斜纹碳纤 · 哑光抗 UV 清漆</small>
+            </span>
+          </button>
+
+          <!-- 03 Zenmuse X9-8K Gimbal Camera -->
+          <button type="button" class="hotspot" data-spot="2" style="left:38.0%;top:65.5%;" aria-label="03 Zenmuse X9-8K 电影云台">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-core"></span>
+          </button>
+          <button type="button" class="stage-label" data-spot="2" style="left:3.5%;bottom:12.5%;">
+            <span class="sl-id">03</span>
+            <span class="sl-body">
+              <strong>Zenmuse X9-8K 云台</strong>
+              <small>6061 铝合金 · 硬质阳极氧化</small>
+            </span>
+          </button>
+
+          <!-- 04 Brushless Motor & Carbon Prop Hub -->
+          <button type="button" class="hotspot" data-spot="3" style="left:74.5%;top:53.5%;" aria-label="04 无刷电机与桨座">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-core"></span>
+          </button>
+          <button type="button" class="stage-label" data-spot="3" style="right:3.5%;bottom:16.5%;">
+            <span class="sl-id">04</span>
+            <span class="sl-body">
+              <strong>无刷电机壳体</strong>
+              <small>7075 航空铝 · CNC 车铣阳极</small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Live Interactive CMF Swatch Spec Bar -->
+        <div class="stage-spec-bar" id="hero-spec-bar">
+          <div class="spec-swatch-block">
+            <span class="spec-chip" id="spec-chip" style="background:#B4B8BC;"></span>
+            <div class="spec-id-col">
+              <span class="spec-part" id="spec-part">01 流线型机身顶壳</span>
+              <span class="spec-pantone" id="spec-pantone">PANTONE Cool Gray 5 C · #B4B8BC</span>
+            </div>
+          </div>
+          <div class="spec-cols">
+            <div class="spec-kv">
+              <span>材质</span>
+              <strong id="spec-mat">AZ91D 镁铝合金 / 复合壳体</strong>
+            </div>
+            <div class="spec-kv">
+              <span>表面处理</span>
+              <strong id="spec-fin">220# 细锆砂 + 哑光金属烤漆</strong>
+            </div>
+            <div class="spec-kv">
+              <span>成型工艺</span>
+              <strong id="spec-proc">半固态压铸 + 精密 CNC 修边</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Card Bento Capabilities Grid -->
+    <section class="bento-section" id="features">
+      <div class="section-head">
+        <span class="section-kicker">CAPABILITIES</span>
+        <h2>围绕真实工业设计交付重构每一个细节</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card bento-wide">
+          <div class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>
+          </div>
+          <h3>锚点自动吸色 · 潘通 C 色号匹配</h3>
+          <p>落点即自动采集 5×5 像素均值，通过 CIELAB 色差算法即时推荐最接近的 3 个 Pantone Solid Coated (C) 色号与 ΔE 数值，一键填入规格卡。</p>
+          <div class="mini-pantone-strip" aria-hidden="true">
+            <div class="mp-chip"><i style="background:#2D3138"></i><span>432 C</span><em>ΔE 1.2</em></div>
+            <div class="mp-chip"><i style="background:#D9531E"></i><span>1665 C</span><em>ΔE 0.8</em></div>
+            <div class="mp-chip"><i style="background:#8A929A"></i><span>Cool Gray 8 C</span><em>ΔE 1.5</em></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/>
+            </svg>
+          </div>
+          <h3>AI 文本批量自动建框</h3>
+          <p>直接粘贴 ChatGPT / Gemini 生成的 CMF 清单或 JSON，自动解析部件、材质、工艺与色号并在画布两侧错落排布标注框。</p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 18h6l4-12h6"/>
+              <circle cx="4" cy="18" r="2"/>
+            </svg>
+          </div>
+          <h3>获奖极简 / 工业卡片一键切换</h3>
+          <p>内置 Red Dot / iF 展板风无框细线与工程评审卡片双套预设，支持自定义常用词条并自动持久化保存。</p>
+        </article>
+
+        <article class="bento-card bento-wide">
+          <div class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="14" rx="2"/>
+              <path d="M8 21h8M12 18v3M7 9h4M7 13h10"/>
+            </svg>
+          </div>
+          <h3>多画板管理 · PPTX / PDF / PNG 原生交付</h3>
+          <p>支持 16:9 演示、4:3 评审、A4 打印与自定义像素画布，多视角多画板同项目管理，导出可在 PowerPoint 中二次微调的原生矢量规格书。</p>
+          <div class="mini-format-strip" aria-hidden="true">
+            <span>PPTX 可编辑矢量</span>
+            <span>PDF 印刷级归档</span>
+            <span>PNG 2× 高清展板</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3-Step Workflow Strip -->
+    <section class="workflow-section" id="workflow">
+      <div class="section-head">
+        <span class="section-kicker">WORKFLOW</span>
+        <h2>三步完成一份工厂与评审都能直接看懂的 CMF 规格书</h2>
+      </div>
+      <div class="workflow-steps">
+        <div class="wf-step">
+          <span class="wf-num">01</span>
+          <h3>导入渲染图与画板</h3>
+          <p>拖入 KeyShot / Blender / Rhino 渲染图，选择 16:9 或 A4 画板比例与中性灰背景。</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">02</span>
+          <h3>点击吸色或 AI 批量建框</h3>
+          <p>画布点击自动采样颜色并推荐潘通 C 色号，或粘贴 AI 文本清单秒级生成整页标注。</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">03</span>
+          <h3>一键导出交付物</h3>
+          <p>切换极简无框细线或工业卡片风格，直接导出 PPTX / PDF / PNG 用于打样与汇报。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <div class="home-footer-inner">
+      <span>CMF Studio · 工业设计 CMF 标注与规格书工作台</span>
+      <span>数据纯本地存储（IndexedDB），保护设计稿隐私</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const saved = localStorage.getItem('cmf-studio-theme') || 'dark';
+      root.setAttribute('data-theme', saved);
+
+      const toggle = document.getElementById('home-theme-toggle');
+      if (toggle) {
+        toggle.addEventListener('click', () => {
+          const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('cmf-studio-theme', next);
+        });
+      }
+
+      const specs = [
+        {
+          part: '01 流线型机身顶壳',
+          hex: '#B4B8BC',
+          pantone: 'PANTONE Cool Gray 5 C · #B4B8BC',
+          mat: 'AZ91D 镁铝合金 / 复合壳体',
+          fin: '220# 细锆砂 + 哑光金属烤漆',
+          proc: '半固态压铸 + 精密 CNC 修边'
+        },
+        {
+          part: '02 3K 碳纤维变形机臂',
+          hex: '#22262C',
+          pantone: 'PANTONE 426 C · #22262C',
+          mat: 'T700 3K 斜纹碳纤维管材',
+          fin: '15° 低光泽抗 UV 哑光清漆',
+          proc: '热压罐卷管一体成型'
+        },
+        {
+          part: '03 Zenmuse X9-8K 电影云台',
+          hex: '#2F343B',
+          pantone: 'PANTONE 432 C · #2F343B',
+          mat: '6061-T6 航空铝合金 + 碳纤镜筒',
+          fin: '三级硬质阳极氧化 + 激光镭雕',
+          proc: '五轴 CNC 一体精铣'
+        },
+        {
+          part: '04 无刷电机与碳纤桨座',
+          hex: '#1E2126',
+          pantone: 'PANTONE Black 6 C · #1E2126',
+          mat: '7075-T6 航空铝合金',
+          fin: '高光 CNC 倒角 + 黑色阳极氧化',
+          proc: '车铣复合精密加工'
+        }
+      ];
+
+      const stage = document.getElementById('hero-stage');
+      const chip = document.getElementById('spec-chip');
+      const partEl = document.getElementById('spec-part');
+      const pantoneEl = document.getElementById('spec-pantone');
+      const matEl = document.getElementById('spec-mat');
+      const finEl = document.getElementById('spec-fin');
+      const procEl = document.getElementById('spec-proc');
+
+      function activateSpot(idx) {
+        const s = specs[idx] || specs[0];
+        stage.querySelectorAll('[data-spot]').forEach(el => {
+          el.classList.toggle('is-active', Number(el.dataset.spot) === idx);
+        });
+        if (chip) chip.style.background = s.hex;
+        if (partEl) partEl.textContent = s.part;
+        if (pantoneEl) pantoneEl.textContent = s.pantone;
+        if (matEl) matEl.textContent = s.mat;
+        if (finEl) finEl.textContent = s.fin;
+        if (procEl) procEl.textContent = s.proc;
+      }
+
+      if (stage) {
+        stage.addEventListener('click', (e) => {
+          const t = e.target.closest('[data-spot]');
+          if (!t) return;
+          activateSpot(Number(t.dataset.spot));
+        });
+        stage.addEventListener('mouseover', (e) => {
+          const t = e.target.closest('.hotspot, .stage-label');
+          if (!t) return;
+          activateSpot(Number(t.dataset.spot));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
